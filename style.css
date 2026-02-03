@@ -1,0 +1,87 @@
+/* Importing readable yet romantic fonts */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Quicksand:wght@400;600&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #fff5f7; /* Very light pink */
+  background-image: radial-gradient(#ffc2d1 0.5px, transparent 0.5px);
+  background-size: 20px 20px; /* Subtle heart-dot pattern */
+  font-family: "Quicksand", sans-serif;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+}
+
+/* The Card Style */
+#questionCard,
+#letterCard {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 15px 35px rgba(255, 182, 193, 0.4);
+  text-align: center;
+  border: 1px solid #ffe4e9;
+}
+
+/* Headings - Clean and Bold */
+h1,
+h2 {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 600;
+  color: #ff4d6d;
+}
+
+#letterCard h1 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-bottom: 2px dashed #ffcad4;
+  padding-bottom: 10px;
+}
+
+/* THE LETTER TEXT - This is the "Lovely" part */
+#typedText {
+  font-family: "Caveat", cursive; /* Beautiful, clear handwriting */
+  font-size: 1.6rem;
+  line-height: 1.4;
+  color: #555;
+  text-align: left; /* Better for reading letters */
+  min-height: 100px;
+}
+
+/* Button Styling */
+#yesBtn {
+  background: linear-gradient(45deg, #ff4d6d, #ff758f);
+  color: white;
+  border: none;
+  padding: 15px 45px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255, 77, 109, 0.3);
+  transition: all 0.3s ease;
+}
+
+#yesBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(255, 77, 109, 0.4);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Smooth scrolling for the letter card */
+#letterCard {
+  max-height: 80vh;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #ffcad4 transparent;
+}
